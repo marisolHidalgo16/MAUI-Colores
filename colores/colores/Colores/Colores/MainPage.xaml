@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Colores.MainPage">
+
+    <ContentPage.Resources>
+        <Color x:Key="primario">#ab3527</Color>
+        <Color x:Key="secundario">#775752</Color>
+        <Color x:Key="terceario">#555c2a</Color>
+    </ContentPage.Resources>
+
+    <Grid x:Name="Container" BackgroundColor="Black">
+        <Frame Margin="10,0,10,0" VerticalOptions="Center">
+            <VerticalStackLayout Spacing="15" VerticalOptions="Center">
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="Large"
+                    HorizontalOptions="Center"
+                    Text="Mezclador de colores!"/>
+
+                <Label Text="Rojo"/>
+                <Slider
+                    x:Name="sldRojo"
+                    MaximumTrackColor="{StaticResource terceario}"
+                    MinimumTrackColor="{StaticResource secundario}"
+                    ThumbColor="{StaticResource primario}"
+                    ValueChanged="slider_ValueChanged"/>
+
+                <Label Text="Verde"/>
+                <Slider
+                    x:Name="sldVerde"
+                    MaximumTrackColor="{StaticResource terceario}"
+                    MinimumTrackColor="{StaticResource secundario}"
+                    ThumbColor="{StaticResource primario}"
+                    ValueChanged="slider_ValueChanged"/>
+
+                <Label Text="Azul"/>
+                <Slider
+                    x:Name="sldAzul"
+                    MaximumTrackColor="{StaticResource terceario}"
+                    MinimumTrackColor="{StaticResource secundario}"
+                    ThumbColor="{StaticResource primario}"
+                    ValueChanged="slider_ValueChanged"/>
+
+                <Frame CornerRadius="25" HorizontalOptions="Center">
+
+                    <StackLayout>
+                        <Label
+                            x:Name="lblHex"
+                            HorizontalTextAlignment="End"
+                            Text="HEX Valor #000000"/>
+
+                        <Button
+                            x:Name="btnRandom"
+                            Background="{StaticResource primario}"
+                            Text="Generar color random"
+                            Clicked="btnRandom_Clicked"/>
+                    </StackLayout>
+                </Frame>
+
+            </VerticalStackLayout>
+        </Frame>
+    </Grid>
+
+</ContentPage>

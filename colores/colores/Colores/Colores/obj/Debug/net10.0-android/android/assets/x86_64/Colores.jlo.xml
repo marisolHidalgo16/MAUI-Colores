@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64c105f5c8f0014daa" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Colores.MainActivity, Colores">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64c105f5c8f0014daa" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Colores.MainApplication, Colores" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Colores" module-name="Colores.dll">
+    <type assembly-qualified-name="Colores.MainActivity, Colores, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="colores.MainActivity" java-key="crc64c105f5c8f0014daa.MainActivity" managed-key="Colores.MainActivity" partial-assembly-qualified-name="Colores.MainActivity, Colores" />
+    <type assembly-qualified-name="Colores.MainApplication, Colores, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="colores.MainApplication" java-key="crc64c105f5c8f0014daa.MainApplication" managed-key="Colores.MainApplication" partial-assembly-qualified-name="Colores.MainApplication, Colores" />
+  </acw-types>
+</api>

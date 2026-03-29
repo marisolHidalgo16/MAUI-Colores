@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Colores" mvid="e13b430e72114be0958f7bab67638f20">
+  <java-to-managed>
+    <entry java-name="crc64c105f5c8f0014daa/MainActivity" managed-name="Colores.MainActivity, Colores" managed-type-token-id="33554441" />
+    <entry java-name="crc64c105f5c8f0014daa/MainApplication" managed-name="Colores.MainApplication, Colores" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64c105f5c8f0014daa/MainActivity" managed-name="Colores.MainActivity, Colores" managed-type-token-id="33554441" />
+    <entry java-name="crc64c105f5c8f0014daa/MainApplication" managed-name="Colores.MainApplication, Colores" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>
